@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="vi">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Mini game dành cho Châu</title>
+    <link rel="stylesheet" href="styles.css">
+  </head>
+  <body>
+    <main class="game-shell">
+      <section class="topbar" aria-label="Thông tin trò chơi">
+        <div>
+          <p class="eyebrow">sử dụng các phím mũi tên để di chuyển</p>
+          <h1>Nhặt các vật phẩm và đi đến cánh cửa</h1>
+        </div>
+        <div class="stats">
+          <span id="levelLabel">Màn 1 / 3</span>
+          <span id="movesLabel">0 bước</span>
+        </div>
+      </section>
+
+      <aside id="inventoryPanel" class="inventory-panel" aria-label="Vật phẩm đã nhặt" hidden>
+        <div id="inventoryList" class="inventory-list"></div>
+      </aside>
+
+      <section class="board-wrap">
+        <div id="board" class="board" role="application" aria-label="Bảng trò chơi mê cung"></div>
+        <div id="rewardPopup" class="reward-popup" hidden>
+          <button id="closeReward" class="close-reward" type="button" aria-label="Đóng">x</button>
+          <p id="rewardText"></p>
+        </div>
+        <div id="message" class="message" hidden>
+          <h2 id="messageTitle">Hoàn thành!</h2>
+          <p id="messageText">Bạn đã đưa mèo con đến cánh cửa.</p>
+          <div id="finalWish" class="final-wish" hidden>
+            <p class="wish-top">Cố gắng học chăm nha người yêu xinh đẹp</p>
+            <img
+              src="Happy Dance Sticker by soconsocon - Find & Share on GIPHY.gif"
+              alt="Ảnh gif chúc mừng"
+            >
+            <p class="wish-bottom">yêu Châu nhất 🌷</p>
+          </div>
+          <button id="nextButton" type="button">Màn tiếp theo</button>
+        </div>
+      </section>
+
+      <section class="controls" aria-label="Điều khiển">
+        <button class="arrow" data-dir="up" type="button" aria-label="Lên">↑</button>
+        <div>
+          <button class="arrow" data-dir="left" type="button" aria-label="Trái">←</button>
+          <button class="arrow" data-dir="down" type="button" aria-label="Xuống">↓</button>
+          <button class="arrow" data-dir="right" type="button" aria-label="Phải">→</button>
+        </div>
+      </section>
+    </main>
+
+    <script src="script.js"></script>
+  </body>
+</html>
